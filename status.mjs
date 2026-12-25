@@ -1,0 +1,1 @@
+export default async () => Response.json({connected: Boolean(process.env.OPENAI_API_KEY)});
